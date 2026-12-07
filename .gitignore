@@ -1,0 +1,68 @@
+# Byte-compiled / packaging
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Environments
+.env
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*~
+
+# Model checkpoints & weights — released via Zenodo, not git
+# (exception: small support data required by the code)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+!src/model/Diffuser/support_data/*.pt
+
+# Project data & results — not distributed with the code
+data/
+schrodit_data/
+schrodit_results/
+results/
+logs/
+
+# Bioinformatics / structure big files
+*.h5
+*.hdf5
+*.cool
+*.mcool
+*.hic
+*.bw
+*.bigwig
+*.dcd
+*.pdb
+
+# Generated figures & LaTeX build artifacts
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+*.svg
+*.aux
+*.out
+*.bbl
+*.blg
+*.fls
+*.xdv
+*.log
+
+# Temporary / scratch
+tmp/
+temp/
+scratch/
+*.tmp
